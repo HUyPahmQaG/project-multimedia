@@ -1,2 +1,4 @@
 numpy
 soundfile
+streamlit>=1.56
+matplotlib
